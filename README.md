@@ -9,6 +9,7 @@ StealthCopilot 不是一个普通的字幕工具，也不是一个只会生成�
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Desktop](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-111827.svg)](#平台支持)
 [![Stack](https://img.shields.io/badge/stack-Go%20%2B%20Vue%203%20%2B%20Wails-2563eb.svg)](#技术栈)
+[![Discord](https://img.shields.io/badge/Discord-加入社区-5865F2.svg?logo=discord&logoColor=white)](https://discord.com/channels/1522837525226459156/1522837525666730007)
 
 ---
 
